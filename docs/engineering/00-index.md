@@ -24,6 +24,12 @@ This folder is the pre-code engineering foundation for Nemesis. Every major impl
 - [Roles and Product Surfaces](13-roles-and-product-surfaces.md)
 - [Glossary](14-glossary.md)
 - [Open Questions and Grilling Checklist](15-open-questions-and-grilling-checklist.md)
+- [Brand and Landing UI Foundation](16-brand-and-landing-ui-foundation.md)
+- [Deployment and Integration Roadmap](17-deployment-and-integration-roadmap.md)
+- [Recommended Tech Stack](18-recommended-tech-stack.md)
+- [Launch App Product Plan](19-launch-app-product-plan.md)
+- [Investor Dashboard Product Spec](20-investor-dashboard-product-spec.md)
+- [Landing Page Implementation Notes](21-landing-page-implementation-notes.md)
 - [ADR 0001: Asset Token Representation](adr/0001-asset-token-representation.md)
 - [ADR 0002: Oracle Batch Updates](adr/0002-oracle-batch-updates.md)
 
@@ -47,6 +53,10 @@ Before implementation starts, each first-slice feature must answer:
 - Which off-chain data becomes on-chain state?
 - Who is legally responsible for asset custody, revenue collection, and investor repayment?
 - Which external standard/API is required for asset telemetry?
+
+## Diagram Rule
+
+For every protocol flow, deployment flow, user journey, oracle path, funding path, or settlement path, create a Mermaid diagram in the relevant engineering doc. Text-only flow descriptions are allowed only as support, not as the primary representation.
 
 ## Documentation Rules
 
